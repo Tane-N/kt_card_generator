@@ -1,0 +1,35 @@
+:root[data-mantine-color-scheme='dark'] {
+  --mantine-color-error: var(--mantine-color-red-4);
+}
+
+/* Translucent white stacks, so every nested card is brighter than the one around it. */
+.mantine-Card-root {
+  background-color: rgb(255 255 255 / 0.045);
+  border-color: rgb(255 255 255 / 0.12);
+}
+
+/* Tabs are controls, so they get the same bright fill as inputs and buttons. */
+.mantine-Tabs-list {
+  gap: 4px;
+}
+
+.mantine-Tabs-tab {
+  background-color: var(--mantine-color-dark-6);
+}
+
+.mantine-Tabs-tab:hover,
+.mantine-Tabs-tab[data-active] {
+  background-color: var(--mantine-color-dark-5);
+}
+
+/* Removable tags sit inside an input, so they go one step brighter than it. */
+.mantine-Pill-root {
+  background-color: #68707b;
+  color: var(--mantine-color-white);
+}
+
+/* Mantine hovers these with the page colour, which would be a near-black hole in a bright control. */
+.mantine-Select-option:hover:not([data-combobox-selected]),
+.mantine-NumberInput-control:hover:not(:disabled) {
+  background-color: var(--mantine-color-dark-5);
+}
